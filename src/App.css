@@ -1,0 +1,170 @@
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fadeIn {
+    animation: fadeIn 1s ease-out;
+}
+
+/* Animated Gradient Waves */
+@keyframes wave-move {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg) scale(1);
+    }
+    50% {
+        transform: translate(-50%, -50%) rotate(180deg) scale(1.2);
+    }
+    100% {
+        transform: translate(-50%, -50%) rotate(360deg) scale(1);
+    }
+}
+
+.wave-animation {
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    top: 50%;
+    left: 50%;
+    border-radius: 40%;
+    filter: blur(60px);
+}
+
+.wave-1 {
+    background: radial-gradient(circle, rgba(6, 182, 212, 0.3) 0%, transparent 70%);
+    animation: wave-move 20s ease-in-out infinite;
+}
+
+.wave-2 {
+    background: radial-gradient(circle, rgba(14, 165, 233, 0.25) 0%, transparent 70%);
+    animation: wave-move 25s ease-in-out infinite reverse;
+}
+
+.wave-3 {
+    background: radial-gradient(circle, rgba(34, 211, 238, 0.2) 0%, transparent 70%);
+    animation: wave-move 30s ease-in-out infinite;
+}
+
+/* Geometric Shapes Animation */
+@keyframes float-rotate {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    25% {
+        transform: translate(100px, -100px) rotate(90deg);
+    }
+    50% {
+        transform: translate(50px, 50px) rotate(180deg);
+    }
+    75% {
+        transform: translate(-50px, -50px) rotate(270deg);
+    }
+}
+
+@keyframes float-scale {
+    0%, 100% {
+        transform: translate(0, 0) scale(1) rotate(0deg);
+    }
+    50% {
+        transform: translate(-80px, 80px) scale(1.5) rotate(180deg);
+    }
+}
+
+@keyframes pulse-glow {
+    0%, 100% {
+        opacity: 0.3;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.6;
+        transform: scale(1.1);
+    }
+}
+
+.geometric-shape {
+    position: absolute;
+    border: 2px solid rgba(6, 182, 212, 0.3);
+    backdrop-filter: blur(2px);
+}
+
+.shape-1 {
+    width: 200px;
+    height: 200px;
+    top: 10%;
+    left: 10%;
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    animation: float-rotate 25s ease-in-out infinite;
+}
+
+.shape-2 {
+    width: 150px;
+    height: 150px;
+    top: 60%;
+    right: 15%;
+    border-radius: 50%;
+    animation: float-scale 20s ease-in-out infinite;
+}
+
+.shape-3 {
+    width: 180px;
+    height: 180px;
+    bottom: 15%;
+    left: 20%;
+    border-radius: 20%;
+    animation: float-rotate 30s ease-in-out infinite reverse;
+}
+
+.shape-4 {
+    width: 120px;
+    height: 120px;
+    top: 30%;
+    right: 25%;
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    animation: pulse-glow 15s ease-in-out infinite;
+}
+
+.shape-5 {
+    width: 220px;
+    height: 220px;
+    bottom: 25%;
+    right: 10%;
+    border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+    animation: float-scale 28s ease-in-out infinite;
+}
+
+/* Remove default margins */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #06b6d4;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #0891b2;
+}
